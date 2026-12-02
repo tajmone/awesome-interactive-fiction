@@ -105,6 +105,12 @@ Alan-related projects:
 * https://github.com/alan-if/alan-goodies[github.com/alan-if/alan-goodies^] -- "`Alan Goodies`", a collection of assorted Alan IF assets.
 * https://github.com/alan-if/alan-xsl-fopub[github.com/alan-if/alan-xsl-fopub^] -- DocBook XSL Template for Alan PDF documentation via Asciidoctor-fopub; includes an XSLTHL Alan definition for Syntax Highlighting.
 
+== Branching Story Kit
+
+* https://github.com/ouba-studio/branching-story-kit[github.com/ouba-studio/branching-story-kit^]
+
+Branching Story Kit is a free, open source (MIT) zero-dependency ES-module engine for creating branching interactive fiction that runs in the browser (includes TypeScript types, JSON Schema, state/memory tracking, and a playable demo).
+Archived on Zenodo (DOI 10.5281/zenodo.24514910).
 
 == Curveship
 

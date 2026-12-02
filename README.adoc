@@ -1,6 +1,6 @@
 = Awesome Interactive Fiction link:https://awesome.re[image:https://awesome.re/badge.svg[]^,title="Awesome"]
 Tristano Ajmone <tajmone@gmail.com>
-2026-09-26
+2026-03-12
 :lang: en
 // Sections & Numbering:
 :sectanchors:
@@ -201,6 +201,12 @@ Alan-related projects:
 * https://github.com/alan-if/alan-goodies[github.com/alan-if/alan-goodies^] -- "`Alan Goodies`", a collection of assorted Alan IF assets.
 * https://github.com/alan-if/alan-xsl-fopub[github.com/alan-if/alan-xsl-fopub^] -- DocBook XSL Template for Alan PDF documentation via Asciidoctor-fopub; includes an XSLTHL Alan definition for Syntax Highlighting.
 
+== Branching Story Kit
+
+* https://github.com/ouba-studio/branching-story-kit[github.com/ouba-studio/branching-story-kit^]
+
+Branching Story Kit is a free, open source (MIT) zero-dependency ES-module engine for creating branching interactive fiction that runs in the browser (includes TypeScript types, JSON Schema, state/memory tracking, and a playable demo).
+Archived on Zenodo (DOI 10.5281/zenodo.24514910).
 
 == Curveship
 
@@ -773,6 +779,7 @@ ____
 * http://www.ifdb.tads.org[Interaction Fiction Database^]
 * https://www.ifarchive.org[The Interaction Fiction Archive^]
 
+* https://myonlinestories.top[MyOnlineStories^] — Free, no-login browser collection of original branching fiction and verified open-source Twine, InkJS, visual novel, and text adventure works (with preserved upstream licenses).
 
 :leveloffset!:
 
