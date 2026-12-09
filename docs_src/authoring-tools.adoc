@@ -112,6 +112,12 @@ Alan-related projects:
 Branching Story Kit is a free, open source (MIT) zero-dependency ES-module engine for creating branching interactive fiction that runs in the browser (includes TypeScript types, JSON Schema, state/memory tracking, and a playable demo).
 Archived on Zenodo (DOI 10.5281/zenodo.24514910).
 
+== Character Agent
+
+* https://characteragent.ai/ai-roleplaying-games/[Character Agent roleplaying guide^]
+
+Character Agent is an iPhone and iPad app for authoring and playing AI-driven text adventures. Authors can set up characters, starting scenarios, and lorebooks; players can branch conversations and play through stories narrated by an AI game master.
+
 == Curveship
 
 * https://nickm.com/curveship/[nickm.com/curveship^]
