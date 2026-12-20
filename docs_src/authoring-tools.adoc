@@ -137,6 +137,13 @@ Character Agent is an iPhone and iPad app for authoring and playing AI-driven te
 
 A Prolog-like logic language, primarily for parser-based games. Compiles to Z-code.
 
+== Dialogue Forge
+
+* https://dialogueforge.org/[dialogueforge.org^]
+* https://github.com/nikatopu/dialogue-forge[github.com/nikatopu/dialogue-forge^]
+
+Free, browser-based visual editor for branching dialogue: build conversations as a node graph with variables and conditions, play them in the editor, and export plain JSON for any game engine.
+
 == Hugo
 
 * https://www.generalcoffee.com/hugo/[www.generalcoffee.com/hugo^]
