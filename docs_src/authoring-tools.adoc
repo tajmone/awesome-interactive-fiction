@@ -271,6 +271,12 @@ Online tools:
 
 An authoring system inspired by Ink, but better for games that have lots of voiceover.
 
+== Quarry
+
+* https://thestoryshack.com/writer/interactive-story-maker/[Quarry^]
+
+A browser-based editor for branching stories with conditional choices, inventory and a built-in player.
+
 == T.A.B.
 
 * https://tab.thinbasic.com/[tab.thinbasic.com^]
