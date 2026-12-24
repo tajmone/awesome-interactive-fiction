@@ -1,6 +1,6 @@
 = Awesome Interactive Fiction link:https://awesome.re[image:https://awesome.re/badge.svg[]^,title="Awesome"]
 Tristano Ajmone <tajmone@gmail.com>
-2026-12-20
+2026-12-24
 :lang: en
 // Sections & Numbering:
 :sectanchors:
@@ -366,6 +366,12 @@ Online tools:
 * https://github.com/patterkit/patter[github.com/patterkit/patter^]
 
 An authoring system inspired by Ink, but better for games that have lots of voiceover.
+
+== Quarry
+
+* https://thestoryshack.com/writer/interactive-story-maker/[Quarry^]
+
+A browser-based editor for branching stories with conditional choices, inventory and a built-in player.
 
 == T.A.B.
 
