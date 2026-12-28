@@ -37,6 +37,22 @@ A free to use, proprietary (closed source) in-browser text adventure and gameboo
 * https://adventuron.io/documentation/[Adventuron User Guide^]
 
 
+== AI Adventure
+
+* https://github.com/twiddlingbits/ai-adventure[github.com/twiddlingbits/ai-adventure^]
+* https://www.takealantern.com/[Take a Lantern -- Play adventures online^]
+* https://www.takealantern.com/authoring/index.html[Authoring guides^]
+
+AI Adventure is an open-source toolkit for writing and playing text adventures with an AI Game Master. Players describe what they want to do in their own words.
+
+It includes two engines:
+
+* *Classic* -- Authors define rooms, objects and puzzles using JSON rules. The AI interprets player input and narrates the results, while the engine enforces the rules.
+* *Thinking* -- Authors write adventures in plain text, much like a traditional tabletop RPG module. The AI plays the role of Game Master, using the module as its guide to describe the world, respond to player actions and keep track of what happens. Adventures can also include illustrations, video, narration and sound effects.
+
+Authors can develop and test adventures locally and submit them for free publication on https://www.takealantern.com/[Take a Lantern^].
+
+
 == Aiee!
 
 * https://web.archive.org/web/20180817013622/http://markdamonhughes.com/Aiee/[markdamonhughes.com/Aiee^] (Wayback Machine, 2018)
