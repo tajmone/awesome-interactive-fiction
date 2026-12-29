@@ -293,6 +293,13 @@ An authoring system inspired by Ink, but better for games that have lots of voic
 
 A browser-based editor for branching stories with conditional choices, inventory and a built-in player.
 
+== StoryAjar
+
+* https://storyajar.com[storyajar.com^]
+* https://github.com/dante01yoon/storyajar[github.com/dante01yoon/storyajar^]
+
+An open source (AGPL-3.0) engine for AI-narrated interactive fiction. It runs on your own computer with the language model you choose, and players type whatever they want to say or do. Authors write a world as a JSON file, or describe it in a text file and let a model draft it. Code keeps the dice, money, wounds and who knows which secret, and the language model writes the prose. Comes with eight stories, five of them in English, Korean, Chinese and Japanese.
+
 == T.A.B.
 
 * https://tab.thinbasic.com/[tab.thinbasic.com^]
