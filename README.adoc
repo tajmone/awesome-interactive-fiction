@@ -1,6 +1,6 @@
 = Awesome Interactive Fiction link:https://awesome.re[image:https://awesome.re/badge.svg[]^,title="Awesome"]
 Tristano Ajmone <tajmone@gmail.com>
-2026-12-24
+2026-12-29
 :lang: en
 // Sections & Numbering:
 :sectanchors:
@@ -131,6 +131,22 @@ For more information, see also:
 A free to use, proprietary (closed source) in-browser text adventure and gamebook authoring tool, by Adventuron Software Limited, UK.
 
 * https://adventuron.io/documentation/[Adventuron User Guide^]
+
+
+== AI Adventure
+
+* https://github.com/twiddlingbits/ai-adventure[github.com/twiddlingbits/ai-adventure^]
+* https://www.takealantern.com/[Take a Lantern -- Play adventures online^]
+* https://www.takealantern.com/authoring/index.html[Authoring guides^]
+
+AI Adventure is an open-source toolkit for writing and playing text adventures with an AI Game Master. Players describe what they want to do in their own words.
+
+It includes two engines:
+
+* *Classic* -- Authors define rooms, objects and puzzles using JSON rules. The AI interprets player input and narrates the results, while the engine enforces the rules.
+* *Thinking* -- Authors write adventures in plain text, much like a traditional tabletop RPG module. The AI plays the role of Game Master, using the module as its guide to describe the world, respond to player actions and keep track of what happens. Adventures can also include illustrations, video, narration and sound effects.
+
+Authors can develop and test adventures locally and submit them for free publication on https://www.takealantern.com/[Take a Lantern^].
 
 
 == Aiee!
@@ -372,6 +388,13 @@ An authoring system inspired by Ink, but better for games that have lots of voic
 * https://thestoryshack.com/writer/interactive-story-maker/[Quarry^]
 
 A browser-based editor for branching stories with conditional choices, inventory and a built-in player.
+
+== StoryAjar
+
+* https://storyajar.com[storyajar.com^]
+* https://github.com/dante01yoon/storyajar[github.com/dante01yoon/storyajar^]
+
+An open source (AGPL-3.0) engine for AI-narrated interactive fiction. It runs on your own computer with the language model you choose, and players type whatever they want to say or do. Authors write a world as a JSON file, or describe it in a text file and let a model draft it. Code keeps the dice, money, wounds and who knows which secret, and the language model writes the prose. Comes with eight stories, five of them in English, Korean, Chinese and Japanese.
 
 == T.A.B.
 
