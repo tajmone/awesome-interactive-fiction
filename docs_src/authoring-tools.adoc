@@ -37,20 +37,19 @@ A free to use, proprietary (closed source) in-browser text adventure and gameboo
 * https://adventuron.io/documentation/[Adventuron User Guide^]
 
 
-== AI Adventure
+== AI Adventure Kit
 
-* https://github.com/twiddlingbits/ai-adventure[github.com/twiddlingbits/ai-adventure^]
-* https://www.takealantern.com/[Take a Lantern -- Play adventures online^]
+* https://github.com/twiddlingbits/ai-adventure-kit[github.com/twiddlingbits/ai-adventure-kit^]
+* https://www.npmjs.com/package/ai-adventure-kit[ai-adventure-kit on npm^]
 * https://www.takealantern.com/authoring/index.html[Authoring guides^]
 
-AI Adventure is an open-source toolkit for writing and playing text adventures with an AI Game Master. Players describe what they want to do in their own words.
+AI Adventure Kit is an open-source toolkit for writing, testing and playing text adventures and illustrated RPGs.
+Authors write each adventure in plain text, in the style of a traditional tabletop RPG module.
+Players describe what they want to do in their own words.
+An AI Game Master runs the game, using the module as a guide to describe the world, play the characters and judge each move.
+Adventures can include illustrations, video, narration and sound effects.
 
-It includes two engines:
-
-* *Classic* -- Authors define rooms, objects and puzzles using JSON rules. The AI interprets player input and narrates the results, while the engine enforces the rules.
-* *Thinking* -- Authors write adventures in plain text, much like a traditional tabletop RPG module. The AI plays the role of Game Master, using the module as its guide to describe the world, respond to player actions and keep track of what happens. Adventures can also include illustrations, video, narration and sound effects.
-
-Authors can develop and test adventures locally and submit them for free publication on https://www.takealantern.com/[Take a Lantern^].
+Authors can test games locally and submit them for free publication on https://www.takealantern.com/[Take a Lantern^].
 
 
 == Aiee!
@@ -142,6 +141,20 @@ TIP: Suggested GitHub topics:
 * https://characteragent.ai/ai-roleplaying-games/[Character Agent roleplaying guide^]
 
 Character Agent is an iPhone and iPad app for authoring and playing AI-driven text adventures. Authors can set up characters, starting scenarios, and lorebooks; players can branch conversations and play through stories narrated by an AI game master.
+
+== Classic Adventure Kit
+
+* https://github.com/twiddlingbits/classic-adventure-kit[github.com/twiddlingbits/classic-adventure-kit^]
+* https://www.npmjs.com/package/classic-adventure-kit[classic-adventure-kit on npm^]
+* https://www.takealantern.com/authoring/index.html[Authoring guides^]
+
+Classic Adventure Kit is an open-source toolkit for writing, testing and playing classic text adventures.
+Authors define rules in JSON or write functions in TypeScript.
+The engine determines which actions are allowed and whether each succeeds.
+Games can run in a terminal without AI.
+
+On https://www.takealantern.com/[Take a Lantern^], readers can play _The Hollow That Answers_ in both Classic Adventure Kit and AI Adventure Kit to compare how each handles the same puzzles.
+
 
 == Curveship
 
